@@ -1,0 +1,5 @@
+# Each rule must fire on its attack traffic and stay silent on everything
+# listed under "quiet_on". Traffic names match functions in tests/traffic.py.
+- sid: 1000001
+  attack: null_scan
+  quiet_on: [normal_web, busy_web_server, syn_flood]
