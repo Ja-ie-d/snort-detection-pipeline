@@ -18,7 +18,7 @@ RUN git clone --depth 1 -b ${SNORT_VERSION} https://github.com/snort3/snort3 \
 
 FROM ubuntu:24.04
 RUN apt-get update && apt-get install -y --no-install-recommends \
-    libdumbnet1 libhwloc15 libluajit-5.1-2 liblzma5 libmnl0 libpcap0.8t64 \
+    libdumbnet1 libhwloc15 libluajit-5.1-2 liblzma5 libmnl0 libnuma1 libpcap0.8t64 \
     libpcre2-8-0 libssl3t64 libuuid1 zlib1g \
     python3 python3-pytest python3-scapy python3-yaml tcpdump \
     && rm -rf /var/lib/apt/lists/*
