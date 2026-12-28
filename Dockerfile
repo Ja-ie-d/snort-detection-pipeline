@@ -6,7 +6,7 @@ ARG SNORT_VERSION=3.13.3.0
 ARG JOBS=2
 RUN apt-get update && apt-get install -y --no-install-recommends \
     autoconf automake bison build-essential ca-certificates cmake flex git \
-    libdumbnet-dev libhwloc-dev libluajit-5.1-dev liblzma-dev libmnl-dev \
+    libdumbnet-dev libfl-dev libhwloc-dev libluajit-5.1-dev liblzma-dev libmnl-dev \
     libpcap-dev libpcre2-dev libssl-dev libtool pkg-config uuid-dev zlib1g-dev
 WORKDIR /src
 RUN git clone --depth 1 -b ${DAQ_VERSION} https://github.com/snort3/libdaq \
